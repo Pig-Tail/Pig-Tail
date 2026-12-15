@@ -5,8 +5,8 @@
 <a href="https://github.com/Pig-Tail"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=900&color=E5654A&center=true&vCenter=true&width=640&lines=attack+surface+%E2%86%92+taint+%E2%86%92+working+PoC+%E2%86%92+CVE;RCE+%C2%B7+authz+bypass+%C2%B7+SSRF+%C2%B7+deserialization+%C2%B7+memory+safety;coordinated+disclosure%2C+no+theoretical+reports" alt="attack surface → taint → working PoC → CVE"></a>
 
 <p>
-  <img src="https://img.shields.io/badge/Assigned_CVEs-81-b5185c?labelColor=24292f&style=for-the-badge">
-  <img src="https://img.shields.io/badge/Published_advisories-91-e5654a?labelColor=24292f&style=for-the-badge">
+  <img src="https://img.shields.io/badge/Assigned_CVEs-82-b5185c?labelColor=24292f&style=for-the-badge">
+  <img src="https://img.shields.io/badge/Published_advisories-92-e5654a?labelColor=24292f&style=for-the-badge">
   <img src="https://img.shields.io/badge/Vulns_reported-198+-d9822b?labelColor=24292f&style=for-the-badge">
   <img src="https://img.shields.io/badge/Projects-67+-56b6c2?labelColor=24292f&style=for-the-badge">
 </p>
@@ -19,13 +19,13 @@
   <a href="https://twitter.com/jgonzalezmilla"><img src="https://img.shields.io/badge/X-@jgonzalezmilla-1DA1F2?logo=x&logoColor=white&style=flat-square"></a>
 </p>
 
-<sub><!--sev:start-->**6** 🟥 Critical · **43** 🟧 High · **32** 🟨 Medium · **11** 🟩 Low<!--sev:end--></sub>
+<sub><!--sev:start-->**7** 🟥 Critical · **43** 🟧 High · **32** 🟨 Medium · **11** 🟩 Low<!--sev:end--></sub>
 
 </div>
 
 ---
 
-### 🎯 Assigned CVEs (81)
+### 🎯 Assigned CVEs (82)
 
 | CVE | Severity | Project | Vulnerability | GitHub |
 |:--|:--|:--|:--|:--|
@@ -110,6 +110,7 @@
 | [**CVE-2026-115894**](https://www.cve.org/CVERecord?id=CVE-2026-115894) | 🟧 High | `pimcore` | Incomplete Twig sandbox hardening exposes admin password hashes, recovery tokens | [advisory](https://github.com/pimcore/pimcore/security/advisories/GHSA-7gfm-v2fx-xrxm) |
 | [**CVE-2026-116695**](https://www.cve.org/CVERecord?id=CVE-2026-116695) | 🟨 Medium | `crass` | Incorrect tokenization of bad URLs enables CSS sanitizer bypass | [advisory](https://github.com/rgrove/crass/security/advisories/GHSA-pq4g-8rxf-4g29) |
 | [**CVE-2026-145492**](https://www.cve.org/CVERecord?id=CVE-2026-145492) | 🟨 Medium | `form-data` | CRLF injection in form-data via unescaped multipart part Content-Type and custom | [advisory](https://github.com/form-data/form-data/security/advisories/GHSA-wxgx-7vwv-qx7f) |
+| [**CVE-2026-151668**](https://www.cve.org/CVERecord?id=CVE-2026-151668) | 🟥 Critical | `xwiki-pro-macros` | Unauthenticated RCE via unescaped `color` parameter in the button macro | [advisory](https://github.com/xwikisas/xwiki-pro-macros/security/advisories/GHSA-7cx2-h582-jmh3) |
 
 <sub>CVE records are public at cve.org; some GitHub advisories are resolved privately (no public advisory page).</sub>
 
