@@ -5,7 +5,7 @@
 <a href="https://github.com/Pig-Tail"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=900&color=E5654A&center=true&vCenter=true&width=640&lines=attack+surface+%E2%86%92+taint+%E2%86%92+working+PoC+%E2%86%92+CVE;RCE+%C2%B7+authz+bypass+%C2%B7+SSRF+%C2%B7+deserialization+%C2%B7+memory+safety;coordinated+disclosure%2C+no+theoretical+reports" alt="attack surface → taint → working PoC → CVE"></a>
 
 <p>
-  <img src="https://img.shields.io/badge/Assigned_CVEs-82-b5185c?labelColor=24292f&style=for-the-badge">
+  <img src="https://img.shields.io/badge/Assigned_CVEs-84-b5185c?labelColor=24292f&style=for-the-badge">
   <img src="https://img.shields.io/badge/Published_advisories-92-e5654a?labelColor=24292f&style=for-the-badge">
   <img src="https://img.shields.io/badge/Vulns_reported-198+-d9822b?labelColor=24292f&style=for-the-badge">
   <img src="https://img.shields.io/badge/Projects-67+-56b6c2?labelColor=24292f&style=for-the-badge">
@@ -25,7 +25,7 @@
 
 ---
 
-### 🎯 Assigned CVEs (82)
+### 🎯 Assigned CVEs (84)
 
 | CVE | Severity | Project | Vulnerability | GitHub |
 |:--|:--|:--|:--|:--|
@@ -109,6 +109,8 @@
 | [**CVE-2026-110782**](https://www.cve.org/CVERecord?id=CVE-2026-110782) | 🟧 High | `saml2` | Incomplete fix of CVE-2026-49283: unsigned embedded Response bypasses HTTP-Artif | [advisory](https://github.com/simplesamlphp/saml2/security/advisories/GHSA-r7hw-jx6r-756g) |
 | [**CVE-2026-115894**](https://www.cve.org/CVERecord?id=CVE-2026-115894) | 🟧 High | `pimcore` | Incomplete Twig sandbox hardening exposes admin password hashes, recovery tokens | [advisory](https://github.com/pimcore/pimcore/security/advisories/GHSA-7gfm-v2fx-xrxm) |
 | [**CVE-2026-116695**](https://www.cve.org/CVERecord?id=CVE-2026-116695) | 🟨 Medium | `crass` | Incorrect tokenization of bad URLs enables CSS sanitizer bypass | [advisory](https://github.com/rgrove/crass/security/advisories/GHSA-pq4g-8rxf-4g29) |
+| [**CVE-2026-126490**](https://www.cve.org/CVERecord?id=CVE-2026-126490) | 🟩 Low | `openemr` | Active Debug Code in fax_view.php Discloses Web Server Group Membership | [advisory](https://github.com/openemr/openemr/security/advisories/GHSA-wc2f-fvpv-c32r) |
+| [**CVE-2026-130727**](https://www.cve.org/CVERecord?id=CVE-2026-130727) | 🟧 High | `nocodb` | Shared View Row Filter Bypass via Primary Key Lookup | [advisory](https://github.com/nocodb/nocodb/security/advisories/GHSA-xjxh-mq5w-mpq6) |
 | [**CVE-2026-145492**](https://www.cve.org/CVERecord?id=CVE-2026-145492) | 🟨 Medium | `form-data` | CRLF injection in form-data via unescaped multipart part Content-Type and custom | [advisory](https://github.com/form-data/form-data/security/advisories/GHSA-wxgx-7vwv-qx7f) |
 | [**CVE-2026-151668**](https://www.cve.org/CVERecord?id=CVE-2026-151668) | 🟥 Critical | `xwiki-pro-macros` | Unauthenticated RCE via unescaped `color` parameter in the button macro | [advisory](https://github.com/xwikisas/xwiki-pro-macros/security/advisories/GHSA-7cx2-h582-jmh3) |
 
@@ -116,7 +118,7 @@
 
 ---
 
-### 🐛 Published GitHub advisories (no CVE assigned) (17)
+### 🐛 Published GitHub advisories (no CVE assigned) (15)
 
 | Advisory | Severity | Project | Vulnerability | CWE |
 |:--|:--|:--|:--|:--|
@@ -133,10 +135,8 @@
 | [`GHSA-rm89-4h58-wv8j`](https://github.com/dfpc-coe/CloudTAK/security/advisories/GHSA-rm89-4h58-wv8j) | 🟨 Medium | `CloudTAK` | Missing connection authorization on POST /api/template — cross-tenant ETL layer  | CWE-639/CWE-862 |
 | [`GHSA-f4cj-5w6j-w765`](https://github.com/dfpc-coe/CloudTAK/security/advisories/GHSA-f4cj-5w6j-w765) | 🟨 Medium | `CloudTAK` | Profile API tokens never expire and cannot be revoked (deletion is cosmetic) | CWE-613/CWE-863 |
 | [`GHSA-h7x6-9mqf-vgmx`](https://github.com/avo-hq/avo/security/advisories/GHSA-h7x6-9mqf-vgmx) | 🟧 High | `avo` | Global Avo.configuration.locale mutation via params[:set_locale] (process-wide s | CWE-471/CWE-1188 |
-| [`GHSA-wc2f-fvpv-c32r`](https://github.com/openemr/openemr/security/advisories/GHSA-wc2f-fvpv-c32r) | 🟩 Low | `openemr` | Active Debug Code in fax_view.php Discloses Web Server Group Membership | CWE-200/CWE-489 |
 | [`GHSA-pfv7-m2fh-6g4v`](https://github.com/crate/crate/security/advisories/GHSA-pfv7-m2fh-6g4v) | 🟨 Medium | `crate` | SSRF via COPY FROM http(s) URLs reachable by any low-privilege DML user | CWE-918 |
 | [`GHSA-q2j6-54g3-jhcj`](https://github.com/glpi-project/glpi-agent/security/advisories/GHSA-q2j6-54g3-jhcj) | 🟧 High | `glpi-agent` | MySQL client option-file injection via unsanitized server-supplied credential fi | CWE-74/CWE-94 |
-| [`GHSA-xjxh-mq5w-mpq6`](https://github.com/nocodb/nocodb/security/advisories/GHSA-xjxh-mq5w-mpq6) | 🟧 High | `nocodb` | Shared View Row Filter Bypass via Primary Key Lookup | CWE-639/CWE-863 |
 
 📂 Runnable PoCs and technical write-ups for every **published &amp; patched** finding live in **[Pig-Tail/security-research](https://github.com/Pig-Tail/security-research)**.
 
