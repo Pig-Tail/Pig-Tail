@@ -5,8 +5,8 @@
 <a href="https://github.com/Pig-Tail"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=900&color=E5654A&center=true&vCenter=true&width=640&lines=attack+surface+%E2%86%92+taint+%E2%86%92+working+PoC+%E2%86%92+CVE;RCE+%C2%B7+authz+bypass+%C2%B7+SSRF+%C2%B7+deserialization+%C2%B7+memory+safety;coordinated+disclosure%2C+no+theoretical+reports" alt="attack surface → taint → working PoC → CVE"></a>
 
 <p>
-  <img src="https://img.shields.io/badge/Assigned_CVEs-84-b5185c?labelColor=24292f&style=for-the-badge">
-  <img src="https://img.shields.io/badge/Published_advisories-92-e5654a?labelColor=24292f&style=for-the-badge">
+  <img src="https://img.shields.io/badge/Assigned_CVEs-85-b5185c?labelColor=24292f&style=for-the-badge">
+  <img src="https://img.shields.io/badge/Published_advisories-95-e5654a?labelColor=24292f&style=for-the-badge">
   <img src="https://img.shields.io/badge/Vulns_reported-198+-d9822b?labelColor=24292f&style=for-the-badge">
   <img src="https://img.shields.io/badge/Projects-67+-56b6c2?labelColor=24292f&style=for-the-badge">
 </p>
@@ -19,13 +19,13 @@
   <a href="https://twitter.com/jgonzalezmilla"><img src="https://img.shields.io/badge/X-@jgonzalezmilla-1DA1F2?logo=x&logoColor=white&style=flat-square"></a>
 </p>
 
-<sub><!--sev:start-->**7** 🟥 Critical · **43** 🟧 High · **32** 🟨 Medium · **11** 🟩 Low<!--sev:end--></sub>
+<sub><!--sev:start-->**7** 🟥 Critical · **45** 🟧 High · **33** 🟨 Medium · **11** 🟩 Low<!--sev:end--></sub>
 
 </div>
 
 ---
 
-### 🎯 Assigned CVEs (84)
+### 🎯 Assigned CVEs (85)
 
 | CVE | Severity | Project | Vulnerability | GitHub |
 |:--|:--|:--|:--|:--|
@@ -113,12 +113,13 @@
 | [**CVE-2026-130727**](https://www.cve.org/CVERecord?id=CVE-2026-130727) | 🟧 High | `nocodb` | Shared View Row Filter Bypass via Primary Key Lookup | [advisory](https://github.com/nocodb/nocodb/security/advisories/GHSA-xjxh-mq5w-mpq6) |
 | [**CVE-2026-145492**](https://www.cve.org/CVERecord?id=CVE-2026-145492) | 🟨 Medium | `form-data` | CRLF injection in form-data via unescaped multipart part Content-Type and custom | [advisory](https://github.com/form-data/form-data/security/advisories/GHSA-wxgx-7vwv-qx7f) |
 | [**CVE-2026-151668**](https://www.cve.org/CVERecord?id=CVE-2026-151668) | 🟥 Critical | `xwiki-pro-macros` | Unauthenticated RCE via unescaped `color` parameter in the button macro | [advisory](https://github.com/xwikisas/xwiki-pro-macros/security/advisories/GHSA-7cx2-h582-jmh3) |
+| [**CVE-2026-158970**](https://www.cve.org/CVERecord?id=CVE-2026-158970) | 🟧 High | `egroupware` | Share-scope escape: `share.php/<token>/../<path>` reads outside the shared item | [advisory](https://github.com/EGroupware/egroupware/security/advisories/GHSA-5f5x-v83g-7f45) |
 
 <sub>CVE records are public at cve.org; some GitHub advisories are resolved privately (no public advisory page).</sub>
 
 ---
 
-### 🐛 Published GitHub advisories (no CVE assigned) (15)
+### 🐛 Published GitHub advisories (no CVE assigned) (17)
 
 | Advisory | Severity | Project | Vulnerability | CWE |
 |:--|:--|:--|:--|:--|
@@ -128,12 +129,14 @@
 | [`GHSA-mgcf-xgv7-5w4x`](https://github.com/glpi-project/glpi-agent/security/advisories/GHSA-mgcf-xgv7-5w4x) | 🟩 Low | `glpi-agent` | Collect task compiles server-controlled regular expression without validation | CWE-1333 |
 | [`GHSA-cwg9-jj5m-pq4q`](https://github.com/glpi-project/glpi-agent/security/advisories/GHSA-cwg9-jj5m-pq4q) | 🟩 Low | `glpi-agent` | Stored XSS via SNMP community/authprotocol credential fields in ToolBox plugin | CWE-79 |
 | [`GHSA-m5p8-h274-f7w8`](https://github.com/opf/openproject/security/advisories/GHSA-m5p8-h274-f7w8) | 🟩 Low | `openproject` | Content Security Policy img-src wildcard enables cross-origin pixel tracking and | CWE-200 |
+| [`GHSA-jp83-cc76-38c9`](https://github.com/dfpc-coe/CloudTAK/security/advisories/GHSA-jp83-cc76-38c9) | 🟧 High | `CloudTAK` | Authenticated full-read SSRF in POST /api/basemap and GET /api/basemap/:basemapi | CWE-918 |
 | [`GHSA-9fx8-47w4-3vw8`](https://github.com/getprobo/probo/security/advisories/GHSA-9fx8-47w4-3vw8) | 🟨 Medium | `probo` | Stored XSS in the console via unsanitized Markdown (iframe srcdoc) in Organizati | CWE-79 |
 | [`GHSA-j2p5-vc4m-xxhx`](https://github.com/OpenCTI-Platform/opencti/security/advisories/GHSA-j2p5-vc4m-xxhx) | 🟨 Medium | `opencti` | Read-only KNOWLEDGE user can delete other users' draft workspaces | CWE-285/CWE-862 |
 | [`GHSA-6crf-vqpj-hvr4`](https://github.com/OpenCTI-Platform/opencti/security/advisories/GHSA-6crf-vqpj-hvr4) | 🟧 High | `opencti` | Unauthenticated resource exhaustion via pre-auth TAXII push body parsing | CWE-400 |
 | [`GHSA-w3h6-4frq-fgm7`](https://github.com/OpenCTI-Platform/opencti/security/advisories/GHSA-w3h6-4frq-fgm7) | 🟧 High | `opencti` | SSRF via response-controlled pagination URL in JSON ingestion | CWE-918 |
 | [`GHSA-rm89-4h58-wv8j`](https://github.com/dfpc-coe/CloudTAK/security/advisories/GHSA-rm89-4h58-wv8j) | 🟨 Medium | `CloudTAK` | Missing connection authorization on POST /api/template — cross-tenant ETL layer  | CWE-639/CWE-862 |
 | [`GHSA-f4cj-5w6j-w765`](https://github.com/dfpc-coe/CloudTAK/security/advisories/GHSA-f4cj-5w6j-w765) | 🟨 Medium | `CloudTAK` | Profile API tokens never expire and cannot be revoked (deletion is cosmetic) | CWE-613/CWE-863 |
+| [`GHSA-hrg9-wv3w-6j84`](https://github.com/dfpc-coe/CloudTAK/security/advisories/GHSA-hrg9-wv3w-6j84) | 🟨 Medium | `CloudTAK` | Authenticated full-read SSRF via redirect — incomplete fix of CVE-2026-54546 in  | CWE-918 |
 | [`GHSA-h7x6-9mqf-vgmx`](https://github.com/avo-hq/avo/security/advisories/GHSA-h7x6-9mqf-vgmx) | 🟧 High | `avo` | Global Avo.configuration.locale mutation via params[:set_locale] (process-wide s | CWE-471/CWE-1188 |
 | [`GHSA-pfv7-m2fh-6g4v`](https://github.com/crate/crate/security/advisories/GHSA-pfv7-m2fh-6g4v) | 🟨 Medium | `crate` | SSRF via COPY FROM http(s) URLs reachable by any low-privilege DML user | CWE-918 |
 | [`GHSA-q2j6-54g3-jhcj`](https://github.com/glpi-project/glpi-agent/security/advisories/GHSA-q2j6-54g3-jhcj) | 🟧 High | `glpi-agent` | MySQL client option-file injection via unsanitized server-supplied credential fi | CWE-74/CWE-94 |
